@@ -43,9 +43,4 @@ Finalmente, transformaremos los datos procesados en un formato optimizado para a
 * Exportación directa de la tabla a formato columnar comprimido mediante la sentencia `COPY TO ... (FORMAT PARQUET)`.
 * **Consultas Zero-Copy (Sin ingesta):** Demostración de lectura directa sobre el archivo `.parquet` recién generado sin necesidad de importarlo a ninguna base de datos.
 
----
 
-## ⚠️ Notas Técnicas Importantes (Windows)
-
-* **Rutas de archivos:** Al ejecutar comandos `COPY TO` en DuckDB, utiliza siempre barras inclinadas hacia adelante (`/`) en lugar de barras invertidas (`\`).
-* **Permisos y nombres de archivo:** Evita exportar archivos directamente a la raíz del disco (`C:/`). Utiliza siempre una carpeta de usuario (ej. `Documentos` o `Escritorio`) y especifica obligatoriamente el nombre completo del archivo de salida con su extensión (ej. `.../diamantes_optimizados.parquet`).
